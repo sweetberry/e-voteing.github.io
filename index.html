@@ -1,0 +1,30 @@
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <base target="_top">
+    <style>
+    * {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  height:100vh;
+}
+iframe {
+  border:none;
+  width:100%;
+  height:100%;
+}
+    </style>
+  </head>
+  <script>
+    window.onload = (e) => {
+        const gasappurl = 'https://script.google.com/macros/s/AKfycbzzOsDM7O75WW-qgo_4NhDPy8tWOHIQSzCL0NNHuKn1ZrOvio-0K3J5FamjIL0I_jaQFw/exec';
+        let ifm = document.getElementById('gasiframe');
+        ifm.src = gasappurl + window.location.search;
+        document.getElementById('debug').innnerHTML = window.location.search;
+    }
+  </script>
+  <body>
+    <iframe id="gasiframe" src="about:blank"></iframe>
+  </body>
+</html>
